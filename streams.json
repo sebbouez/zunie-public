@@ -1,0 +1,150 @@
+{
+  "schema": 2,
+  "name": "Catalogue Zunie",
+  "updated": "2026-11-28",
+  "streams": [
+    {
+      "id": "somafm-vaporwaves",
+      "revision": 1,
+      "title": "Vaporwaves",
+      "author": "SomaFM",
+      "url": "https://ice5.somafm.com/vaporwaves-128-mp3",
+      "website": "https://somafm.com/vaporwaves",
+      "logo": "logo.png",
+      "accent": "#a300ef",
+      "manifest": "stream.json",
+      "fallbackUrls": [
+        "https://ice1.somafm.com/vaporwaves-128-mp3"
+      ],
+      "tags": [
+        "vaporwave",
+        "electronic"
+      ],
+      "language": "en",
+      "country": "US"
+    },
+    {
+      "id": "somafm-groovesalad",
+      "revision": 1,
+      "title": "Groove Salad",
+      "author": "SomaFM",
+      "url": "https://ice1.somafm.com/groovesalad-128-mp3",
+      "fallbackUrls": [
+        "https://ice2.somafm.com/groovesalad-128-mp3"
+      ],
+      "website": "https://somafm.com/groovesalad/",
+      "logo": "https://somafm.com/img3/groovesalad-400.jpg",
+      "tags": [
+        "ambient",
+        "downtempo"
+      ],
+      "language": "en",
+      "country": "US"
+    },
+    {
+      "id": "somafm-dronezone",
+      "revision": 1,
+      "title": "Drone Zone",
+      "author": "SomaFM",
+      "url": "https://ice1.somafm.com/dronezone-128-mp3",
+      "fallbackUrls": [
+        "https://ice2.somafm.com/dronezone-128-mp3"
+      ],
+      "website": "https://somafm.com/dronezone/",
+      "logo": "https://somafm.com/img3/dronezone-400.jpg",
+      "tags": [
+        "ambient"
+      ],
+      "language": "en",
+      "country": "US"
+    },
+    {
+      "id": "somafm-defcon",
+      "revision": 1,
+      "title": "DEF CON Radio",
+      "author": "SomaFM",
+      "url": "https://ice1.somafm.com/defcon-128-mp3",
+      "fallbackUrls": [
+        "https://ice2.somafm.com/defcon-128-mp3"
+      ],
+      "website": "https://somafm.com/defcon/",
+      "logo": "https://somafm.com/img3/defcon-400.jpg",
+      "tags": [
+        "electronic"
+      ],
+      "language": "en",
+      "country": "US"
+    },
+    {
+      "id": "somafm-lush",
+      "revision": 1,
+      "title": "Lush",
+      "author": "SomaFM",
+      "url": "https://ice1.somafm.com/lush-128-mp3",
+      "fallbackUrls": [
+        "https://ice2.somafm.com/lush-128-mp3"
+      ],
+      "website": "https://somafm.com/lush/",
+      "logo": "https://somafm.com/img3/lush-400.jpg",
+      "tags": [
+        "chillout",
+        "vocal"
+      ],
+      "language": "en",
+      "country": "US"
+    },
+    {
+      "id": "somafm-secretagent",
+      "revision": 1,
+      "title": "Secret Agent",
+      "author": "SomaFM",
+      "url": "https://ice1.somafm.com/secretagent-128-mp3",
+      "fallbackUrls": [
+        "https://ice2.somafm.com/secretagent-128-mp3"
+      ],
+      "website": "https://somafm.com/secretagent/",
+      "logo": "https://somafm.com/img3/secretagent-400.jpg",
+      "tags": [
+        "lounge"
+      ],
+      "language": "en",
+      "country": "US"
+    },
+    {
+      "id": "somafm-deepspaceone",
+      "revision": 1,
+      "title": "Deep Space One",
+      "author": "SomaFM",
+      "url": "https://ice1.somafm.com/deepspaceone-128-mp3",
+      "fallbackUrls": [
+        "https://ice2.somafm.com/deepspaceone-128-mp3"
+      ],
+      "website": "https://somafm.com/deepspaceone/",
+      "logo": "https://somafm.com/img3/deepspaceone-400.jpg",
+      "tags": [
+        "ambient",
+        "space"
+      ],
+      "language": "en",
+      "country": "US"
+    },
+    {
+      "id": "somafm-spacestation",
+      "revision": 1,
+      "title": "Space Station Soma",
+      "author": "SomaFM",
+      "url": "https://ice1.somafm.com/spacestation-128-mp3",
+      "fallbackUrls": [
+        "https://ice2.somafm.com/spacestation-128-mp3"
+      ],
+      "website": "https://somafm.com/spacestation/",
+      "logo": "https://somafm.com/img3/spacestation-400.jpg",
+      "tags": [
+        "electronic",
+        "space"
+      ],
+      "language": "en",
+      "country": "US"
+    }
+  ]
+}
